@@ -91,7 +91,7 @@
             tr
               td.text-center #[b Ejemplo]
               td Curso sobre la nueva normativa laboral para el equipo de talento humano.
-              td Práctica guiada en el manejo del software de nómina.
+              td Práctica guiada en el manejo del #[i software] de nómina.
       .row.bg-c8
         .col-12.px-5
           Separador
